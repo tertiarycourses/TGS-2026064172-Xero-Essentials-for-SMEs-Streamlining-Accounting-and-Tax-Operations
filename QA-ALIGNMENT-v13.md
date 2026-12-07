@@ -1,3 +1,5 @@
+> Historical record of an earlier release, issued under the previous code TGS-2020505315. The course was re-coded to TGS-2026064172 in v13.1 (7 December 2026).
+
 # QA and Alignment Report — v13
 
 ## Outcome

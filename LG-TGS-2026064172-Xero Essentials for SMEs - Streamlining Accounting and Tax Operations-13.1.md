@@ -1,7 +1,7 @@
 # Xero Essentials for SMEs: Streamlining Accounting and Tax Operations — Learner Guide
 
-**Course code:** TGS-2020505315  
-**Version:** 13.0 · 16 August 2026
+**Course code:** TGS-2026064172  
+**Version:** 13.1 · 7 December 2026
 
 ## How to use this guide
 

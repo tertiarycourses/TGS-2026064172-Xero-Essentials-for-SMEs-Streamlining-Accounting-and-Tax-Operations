@@ -9,9 +9,9 @@ Hands-on courseware for configuring Xero, processing day-to-day SME transactions
 | Duration | 1 day · 8 hours, plus a 1-hour assessment |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/casl-xero-essentials-for-smes-streamlining-accounting-and-tax-operations.html) |
 | Funding | Up to 70% course-fee funding for eligible learners. Eligibility and terms apply; the course page states funding validity through 31 May 2027. |
-| Courseware release | v13 |
+| Courseware release | v13.1 |
 
-> The v13 courseware files were built under the course's previous code, `TGS-2020505315`, which still appears in their file names and cover pages.
+> Re-coded on renewal in v13.1 (7 December 2026): previously `TGS-2020505315`.
 
 ## About the course
 
@@ -50,11 +50,11 @@ Ten progressive, self-contained activities with realistic CSV/XLSX mock data. St
 
 | Material | Editable | PDF |
 |---|---|---|
-| Trainer slide deck (v13) | [PPTX](<WSQ - Master Trainer Slides - Xero Essentials for SMEs - Streamlining Accounting and Tax Operations - v13.pptx>) | [PDF](<WSQ - Master Trainer Slides - Xero Essentials for SMEs - Streamlining Accounting and Tax Operations - v13.pdf>) |
-| Learner Guide | [DOCX](<LG-TGS-2020505315-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.0.docx>) | [PDF](<LG-TGS-2020505315-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.0.pdf>) |
-| Lesson Plan | [DOCX](<LP-TGS-2020505315-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.0.docx>) | [PDF](<LP-TGS-2020505315-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.0.pdf>) |
+| Trainer slide deck (v13.1) | [PPTX](<WSQ - Master Trainer Slides - Xero Essentials for SMEs - Streamlining Accounting and Tax Operations - v13.1.pptx>) | [PDF](<WSQ - Master Trainer Slides - Xero Essentials for SMEs - Streamlining Accounting and Tax Operations - v13.1.pdf>) |
+| Learner Guide | [DOCX](<LG-TGS-2026064172-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.1.docx>) | [PDF](<LG-TGS-2026064172-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.1.pdf>) |
+| Lesson Plan | [DOCX](<LP-TGS-2026064172-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.1.docx>) | [PDF](<LP-TGS-2026064172-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.1.pdf>) |
 
-The Learner Guide is mirrored in Markdown: [LG-TGS-2020505315-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.0.md](<LG-TGS-2020505315-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.0.md>). Supporting records: [source coverage](SOURCE-COVERAGE-v13.md) and [QA and alignment report](QA-ALIGNMENT-v13.md). The slide deck is concept-led and visual; click-by-click procedures, evidence requirements and acceptance criteria live in the Learner Guide and activity packs.
+The Learner Guide is mirrored in Markdown: [LG-TGS-2026064172-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.1.md](<LG-TGS-2026064172-Xero Essentials for SMEs - Streamlining Accounting and Tax Operations-13.1.md>). Supporting records: [source coverage](SOURCE-COVERAGE-v13.md) and [QA and alignment report](QA-ALIGNMENT-v13.md). The slide deck is concept-led and visual; click-by-click procedures, evidence requirements and acceptance criteria live in the Learner Guide and activity packs.
 
 ## Public and private distribution boundary
 
